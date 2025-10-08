@@ -1,0 +1,5 @@
+variable "vnet" {}
+  
+variable "subnets" {}
+  
+
